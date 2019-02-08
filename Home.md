@@ -1,2 +1,2 @@
-#Bienvenido a la comunidad de Realidad Aumentada de Latinoamerica
+Bienvenido a la comunidad de realidad aumentada de latinoamerica
 
