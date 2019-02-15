@@ -1,3 +1,4 @@
+
 Bienvenido a la comunidad de realidad aumentada de latinoamerica
 
 # Quienes Somos?
@@ -17,6 +18,6 @@ Este proyecto es de código abierto, si va usar código que este acá publicado 
 * Si va a usar código externo o uso información relevante para su proyecto de terceros favor hacer la referencia debida.
 # Como esta estructurado este repositorio?
 El repositorio aun no tiene una roadmap. En su inicio es irlo estructurando
-*Wiki (Contendrá Artículos de interés relacionados con la comunidad como Actividades, Tutoriales, Guías, Enlaces ...)
-*Presentación (En este repositorio se irán subiendo los archivos correspondientes a actividades, vídeos, presentaciones, audios, 
-*En la sección Issues de cada repositorio puede encontrar hilos de discusión en los que podrá participar. Los issues de esta indole permaneceran abiertos, si desea sugerir un cambio o hacer una petición de actividad favor hágalo a través de este medio de esta forma sus participantes recibirán las notificaciones y podrán tomar en cuenta su petición.
+* Wiki (Contendrá Artículos de interés relacionados con la comunidad como Actividades, Tutoriales, Guías, Enlaces ...)
+* Presentación (En este repositorio se irán subiendo los archivos correspondientes a actividades, vídeos, presentaciones, audios, 
+* En la sección Issues de cada repositorio puede encontrar hilos de discusión en los que podrá participar. Los issues de esta indole permaneceran abiertos, si desea sugerir un cambio o hacer una petición de actividad favor hágalo a través de este medio de esta forma sus participantes recibirán las notificaciones y podrán tomar en cuenta su petición.
