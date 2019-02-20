@@ -4,7 +4,7 @@ Bienvenido a la comunidad de Realidad Aumentada de Latinoamerica
 # Quienes Somos?
 Somos un grupo de alrededor de 80 personas y empresas que esta indagando y desarrollando contenido en español para el acceso a tecnologías immersivas como los son AR/VR/MR. Las redes sociales de difusión son las siguientes:
 * Grupo Facebook: https://www.facebook.com/groups/274123580095852/
-* Chat Telegram AR Latam tg://join?invite=KOtZABPDYf2Qvuu
+* Chat Telegram AR Latam https://t.me/joinchat/KOtZABPDYf2QvuuXx8hTHg
 * Web de Contenidos XR https://emiliusvgs.com
 # A Quien va dirigida la comunidad?
 Entusiastas, creadores, investigadores, publico en general que este interesado en las tecnologías AR/VR/MR.
