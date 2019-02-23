@@ -21,6 +21,8 @@
 * Experimento AR con Magic Mask https://youtu.be/HMtje_lH_5c . 
 * Registro F8 https://www.f8.com/register .
 * Experimento de Realidad Aumentada - Anatomía https://twitter.com/JesseDamiani/status/1098955452854034438 .
+* Realidad Aumentada y Machine Learning https://twitter.com/jeffchangart/status/1097262122797535232 .
+* Arte y Realidad Aumentada https://www.facebook.com/VDimant/videos/821409344874225/UzpfSTgwOTAwNTcxMzoxMDE2MTYxMjIxNzA3MDcxNA/ .
 
 
 
